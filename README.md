@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [B&H Photo Video Product API](#bh-photo-video-product-api) | `/v2/bhphotovideo/product` | 1 | Read a B&H Photo Video product from its URL or id. Returns price, rating, specifications, and box contents. |
-| [B&H Photo Video Search API](#bh-photo-video-search-api) | `/v2/bhphotovideo/search` | 1 | Search B&H Photo Video by keyword or search URL. Returns BH numbers, dollar prices, and a next page URL. |
+| [B&H Photo Video Product API](#bh-photo-video-product-api) | `/v2/bhphotovideo/product` | 100 | Read a B&H Photo Video product from its URL or id. Returns price, rating, specifications, and box contents. |
+| [B&H Photo Video Search API](#bh-photo-video-search-api) | `/v2/bhphotovideo/search` | 100 | Search B&H Photo Video by keyword or search URL. Returns BH numbers, dollar prices, and a next page URL. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read a B&H Photo Video product from its URL or id. Returns price, rating, specifications, and box contents.
 
-`GET | POST https://api.piloterr.com/v2/bhphotovideo/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/bhphotovideo/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -174,7 +174,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search B&H Photo Video by keyword or search URL. Returns BH numbers, dollar prices, and a next page URL.
 
-`GET | POST https://api.piloterr.com/v2/bhphotovideo/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/bhphotovideo/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -353,7 +353,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/bhphotovideo/product` **1**, `/v2/bhphotovideo/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/bhphotovideo/product` **100**, `/v2/bhphotovideo/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the B&H Photo Video API return?
 
